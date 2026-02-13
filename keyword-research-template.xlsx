@@ -1,0 +1,44 @@
+# Keyword Research Template Structure
+
+## Column Headers for Excel/Google Sheets
+
+| Keyword | Monthly Volume | Competition | Keyword Difficulty | Intent Type | Content Type | Priority Score | Target URL | Status | Notes |
+|---------|----------------|-------------|-------------------|-------------|-------------|---------------|------------|---------|-------|
+
+## Intent Classifications
+
+### Informational Intent
+- how to + AI
+- what is + AI tool
+- AI + tutorial
+- AI + guide
+
+### Commercial Investigation  
+- best + AI tool
+- AI tool + vs + alternative
+- AI tool + pricing
+- AI tool + review
+
+### Transactional Intent
+- AI tool + discount
+- AI tool + buy
+- AI tool + sign up
+- AI tool + trial
+
+## Priority Score Formula
+Priority = (Volume × 0.3) + (Relevance × 0.4) + (Competition × -0.2) + (Urgency × 0.1)
+
+## Content Type Mappings
+1. **How-to Questions** → Tutorial/Guide
+2. **Best Questions** → Listicle/Comparison  
+3. **vs Questions** → Head-to-Head Review
+4. **Pricing Questions** → Cost Analysis
+5. **Alternative Questions** → Alternative Guide
+
+## Status Tracking
+- Research: Initial keyword discovery
+- Mapped: Content type assigned
+- Creating: Content in production
+- Published: Live content
+- Ranking: Achieved top 20
+- Converting: Generating revenue
